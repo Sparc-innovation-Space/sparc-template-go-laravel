@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "port": 8080,
+  "health_path": "/healthz",
+  "build_method": "auto",
+  "settings": {
+    "SERVER_HOST": "0.0.0.0",
+    "SERVER_PORT": "8080"
+  }
+}
